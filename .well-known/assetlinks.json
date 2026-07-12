@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.dayripple.app",
+      "sha256_cert_fingerprints": [
+        "1C:11:E0:FB:F1:3D:19:46:23:66:28:35:3E:AC:53:87:5B:48:FD:23:72:7A:6A:F0:09:FB:7C:51:DD:E0:D0:BE"
+      ]
+    }
+  }
+]
